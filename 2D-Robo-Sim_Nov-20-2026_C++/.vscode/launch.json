@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Minitel",
+      "request": "launch",
+      "mainClass": "Minitel",
+      "projectName": "Code_54e8671f"
+    },
+    {
+      "type": "java",
+      "name": "CellAutomatonTester",
+      "request": "launch",
+      "mainClass": "CellAutomatonTester",
+      "projectName": "Code_54e8671f"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": ".",
+      "program": "build/Debug/outDebug"
+    }
+  ]
+}
