@@ -1,0 +1,88 @@
+:root{
+    --ink: #23241f;
+    --backing: #e1ebff;
+    --backingr-dim: #bbd1ff;
+    --gold: #d0ab47;
+    --dark-gold: #886810;
+    --mono: monospace;
+    --serif: "EB Garamond", serif;
+  }
+
+  *{ box-sizing:border-box; }
+  
+  html, body{ height: 100%; }
+
+  body{
+    margin:0;
+    background: var(--ink);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 25px;
+  }
+
+  .binder{
+    width: 100vw;
+    min-height: 100vh; 
+    background: var(--backing);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  h1{
+    margin: 95px 0 15px 0;
+    font-size: 75px;
+  }
+
+  h2{
+    padding: 75px;
+    margin: 15px 0;
+    font-size: 45px;
+    text-decoration: none;
+  }
+
+  p{
+    margin: 5px 0;
+    font-family: var(--serif);
+  }
+
+  .end{
+    margin-bottom: 45px;
+  }
+
+  .fancy{
+    margin: 5px 0;
+    font-family: var(--cursive);
+  }
+
+  a{
+    color: var(--ink);
+    font-family: var(--cursive);
+    font-size: 35px;
+    text-decoration: none;
+  }
+
+  a.gold{
+    color: var(--dark-gold);
+    font-family: var(--cursive);
+    font-size: 35px;
+    text-decoration: none;
+  }
+
+  .footer{
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 20px 30px;
+
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
