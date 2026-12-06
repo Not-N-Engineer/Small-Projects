@@ -1,9 +1,10 @@
 :root{
     --ink: #23241f;
-    --backing: #ebe2f0;
-    --backingr-dim: #c0afc9;
-    --gold: #8a6d1f;
-    --dark-gold: #756027;
+    --backing: #f0e8f4;
+    --backingr-dim: #cebad8;
+    --yellow: #e9d089;
+    --gold: #a98d42;
+    --dark-gold: #92772f;
     --cursive: "Mea Culpa", cursive;
     --serif: "EB Garamond", serif;
   }
@@ -16,7 +17,7 @@
     margin:0;
     background: var(--ink);
     color: var(--ink);
-    font-family: var(--cursive);
+    font-family: var(--serif);
     font-style: italic;
     font-size: 25px;
   }
@@ -80,6 +81,16 @@
     padding: 15px 20px;
     font-family: var(--serif);
     font-size: 20px;
+  }
+
+  .lines{
+    background: repeating-linear-gradient(
+      to bottom,
+      var(--yellow) 0px,
+      var(--yellow) 100vw,
+      transparent 2px,
+      transparent 14px
+    );
   }
 
   .title a{
