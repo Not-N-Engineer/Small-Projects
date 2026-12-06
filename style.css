@@ -43,9 +43,9 @@
     background: radial-gradient(
       circle,
       var(--yellow) 0.5px,
-      var(--backing) 1px,
+      var(--backing) 1px
     );
-    background-size: 16px, 16px;
+    background-size: 16px 16px;
 
     display: flex;
     flex-direction: column;
