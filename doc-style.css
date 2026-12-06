@@ -1,7 +1,7 @@
 :root{
     --ink: #23241f;
     --backing: #e1ebff;
-    --backingr-dim: #bbd1ff;
+    --backing-dim: #bbd1ff;
     --gold: #d0ab47;
     --dark-gold: #886810;
     --mono: monospace;
@@ -24,7 +24,21 @@
   .binder{
     width: 100vw;
     min-height: 100vh; 
-    background: var(--backing);
+    background: 
+    repeating-linear-gradient(
+      to bottom,
+      var(--backing) 0px,
+      var(--backing) 1px,
+      var(--backing-dim) 1px,
+      var(--backing-dim) 20px
+    )
+    repeating-linear-gradient(
+      to right,
+      var(--backing) 0px,
+      var(--backing) 1px,
+      var(--backing-dim) 1px,
+      var(--backing-dim) 20px
+    );
 
     display: flex;
     flex-direction: column;

@@ -39,8 +39,13 @@
 
   .binder{
     width: 100vw;
-    min-height: 100vh; 
-    background: var(--backing);
+    min-height: 100vh;
+    background: radial-gradient(
+      circle,
+      var(--yellow) 0.5px,
+      var(--backing) 1px,
+    );
+    background-size: 16px, 16px;
 
     display: flex;
     flex-direction: column;
@@ -83,16 +88,6 @@
     font-size: 20px;
   }
 
-  .lines{
-    background: repeating-linear-gradient(
-      to bottom,
-      var(--yellow) 0px,
-      var(--yellow) 100vw,
-      transparent 2px,
-      transparent 14px
-    );
-  }
-
   .title a{
     position: absolute;
     inset: 0;
@@ -126,20 +121,9 @@
 
   a{
     color: var(--ink);
-    font-family: var(--cursive);
+    font-family: var(--serif);
     font-size: 35px;
     text-decoration: none;
-  }
-
-  a.gold{
-    color: var(--dark-gold);
-    font-family: var(--cursive);
-    font-size: 35px;
-    text-decoration: none;
-  }
-
-  a.gold:hover{
-    color: var(--gold);
   }
 
   .footer{
